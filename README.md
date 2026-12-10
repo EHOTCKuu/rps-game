@@ -58,7 +58,7 @@
 
 ## Запуск
 
-**git clone https://github.com/твой-логин/rps-game.git**  
+**git clone https://github.com/EHOTCKuu/rps-game.git**  
 **cd rps-game**  
 **npm install**  
 **npm run dev**
