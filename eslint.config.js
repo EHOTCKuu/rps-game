@@ -7,10 +7,10 @@ import prettier from 'eslint-plugin-prettier';
 import prettierConfig from 'eslint-config-prettier';
 
 export default tseslint.config(
-	{ignores: ['dist', 'node_modules']},
+	{ ignores: ['dist', 'node_modules'] },
 	{
 		extends: [js.configs.recommended, ...tseslint.configs.recommended],
-		files: ['**/*.{ts,tsx}'],
+		files: ['src/**/*.{ts,tsx}'],
 		languageOptions: {
 			ecmaVersion: 2020,
 			globals: globals.browser,
@@ -26,7 +26,7 @@ export default tseslint.config(
 		},
 		rules: {
 			...reactHooks.configs.recommended.rules,
-			'react-refresh/only-export-components': ['warn', {allowConstantExport: true}],
+			'react-refresh/only-export-components': ['warn', { allowConstantExport: true }],
 			'prettier/prettier': [
 				'off',
 				{
@@ -39,9 +39,9 @@ export default tseslint.config(
 			'@typescript-eslint/indent': 'off',
 			'@typescript-eslint/no-unused-vars': [
 				'warn',
-				{argsIgnorePattern: '^_', varsIgnorePattern: '^_'},
+				{ argsIgnorePattern: '^_', varsIgnorePattern: '^_' },
 			],
-			'no-console': ['warn', {allow: ['warn', 'error']}],
+			'no-console': ['warn', { allow: ['warn', 'error'] }],
 		},
 	},
 	prettierConfig,
