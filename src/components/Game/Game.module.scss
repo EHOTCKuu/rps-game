@@ -1,0 +1,279 @@
+.card {
+	display: flex;
+	flex-direction: column;
+	gap: 18px;
+}
+
+.locked {
+	pointer-events: none;
+}
+
+.locked .moves {
+	opacity: 0.8;
+}
+
+.modeRow {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	flex-wrap: wrap;
+}
+
+.modeLabel {
+	font-size: 14px;
+	color: $text-muted;
+}
+
+.modeSwitch {
+	display: inline-flex;
+	background: $bg-switch;
+	border-radius: 10px;
+	padding: 3px;
+	gap: 3px;
+}
+
+.modeBtn {
+	border: none;
+	background: transparent;
+	padding: 7px 14px;
+	border-radius: 8px;
+	font-size: 13px;
+	color: $text-muted;
+	transition:
+		background 0.15s ease,
+		color 0.15s ease;
+
+	&:hover {
+		color: $accent;
+	}
+}
+
+.modeActive {
+	background: $bg-card;
+	color: $text-main;
+	box-shadow: $shadow-switch;
+	font-weight: 500;
+}
+
+.arena {
+	display: grid;
+	grid-template-columns: 1fr auto 1fr;
+	align-items: center;
+	gap: 16px;
+	padding: 12px 0;
+	user-select: none;
+}
+
+.side {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 8px;
+}
+
+.sideLabel {
+	font-size: 12px;
+	color: $text-light;
+	text-transform: uppercase;
+	letter-spacing: 0.06em;
+}
+
+.moveBox {
+	width: 92px;
+	height: 92px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 44px;
+	background: $bg-input;
+	border-radius: 16px;
+	border: 1px solid $border-light;
+}
+
+.vs {
+	font-size: 14px;
+	font-weight: 600;
+	color: $text-light;
+}
+
+.shaking .moveBox {
+	animation: shake 0.45s ease-in-out;
+}
+
+.resultRow {
+	min-height: 28px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.resultPending {
+	font-size: 13px;
+	color: $text-light;
+}
+
+.result {
+	font-size: 15px;
+	font-weight: 600;
+	display: inline-block;
+}
+
+.resultShow {
+	animation: bounce 0.35s ease-out;
+}
+
+.win {
+	color: $color-win;
+}
+
+.lose {
+	color: $color-lose;
+}
+
+.draw {
+	color: $color-draw;
+}
+
+.moves {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 10px;
+}
+
+.moveEmoji {
+	font-size: 28px;
+}
+
+.moveText {
+	font-size: 13px;
+	color: $text-main;
+}
+
+.statsGrid {
+	display: grid;
+	grid-template-columns: repeat(5, 1fr);
+	gap: 8px;
+}
+
+.stat {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 4px;
+	padding: 10px 4px;
+	background: $bg-input;
+	border-radius: 10px;
+}
+
+.statValue {
+	font-size: 18px;
+	font-weight: 600;
+	color: $accent;
+	display: inline-block;
+}
+
+.streakActive {
+	color: $color-streak;
+	animation: pulse 1s infinite;
+}
+
+.statLabel {
+	font-size: 11px;
+	color: $text-dim;
+	text-align: center;
+}
+
+.log {
+	border-top: 1px solid $border-soft;
+	padding-top: 14px;
+}
+
+.logTitle {
+	font-size: 13px;
+	font-weight: 500;
+	color: $text-muted;
+	margin-bottom: 8px;
+}
+
+.logList {
+	list-style: none;
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+}
+
+.logItem {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	padding: 6px 10px;
+	background: $bg-soft;
+	border-radius: 8px;
+	font-size: 14px;
+}
+
+.logVs {
+	font-size: 11px;
+	color: $text-light;
+}
+
+.logResult {
+	margin-left: auto;
+	font-size: 12px;
+	font-weight: 500;
+}
+
+.summary {
+	padding: 16px;
+	background: $bg-input;
+	border-radius: 12px;
+	text-align: center;
+}
+
+.summaryText {
+	font-size: 14px;
+	color: $text-main;
+	margin-bottom: 12px;
+
+	strong {
+		color: $accent;
+	}
+}
+
+@media (max-width: 520px) {
+	.card {
+		padding: 18px;
+	}
+
+	.moves {
+		gap: 8px;
+	}
+
+	.moveEmoji {
+		font-size: 24px;
+	}
+
+	.statsGrid {
+		grid-template-columns: repeat(3, 1fr);
+	}
+
+	.moveBox {
+		width: 72px;
+		height: 72px;
+		font-size: 34px;
+	}
+}
+
+.modalFallback {
+	position: fixed;
+	inset: 0;
+	background: $overlay;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	z-index: 50;
+	color: $bg-card;
+	font-size: 18px;
+	font-weight: 500;
+	animation: pulse 1.5s infinite;
+}

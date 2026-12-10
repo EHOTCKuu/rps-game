@@ -1,0 +1,31 @@
+.title {
+	font-size: 20px;
+	font-weight: 600;
+	color: $text-main;
+	margin-bottom: 8px;
+}
+
+.subtitle {
+	font-size: 14px;
+	color: $text-muted;
+	margin-bottom: 18px;
+
+	strong {
+		color: $accent;
+	}
+}
+
+.input {
+	width: 100%;
+	padding: 12px 14px;
+	border: 1px solid $border;
+	border-radius: 10px;
+	font-size: 15px;
+	margin-bottom: 12px;
+	outline: none;
+	color: $text-main;
+
+	&:focus {
+		border-color: $accent-light;
+	}
+}

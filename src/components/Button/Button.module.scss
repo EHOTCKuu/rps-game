@@ -1,0 +1,87 @@
+.button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	border: none;
+	font-family: inherit;
+	cursor: pointer;
+	user-select: none;
+	transition:
+		background 0.15s ease,
+		border-color 0.15s ease,
+		color 0.15s ease,
+		transform 0.12s ease,
+		opacity 0.15s ease;
+
+	&:disabled {
+		opacity: 0.55;
+		cursor: not-allowed;
+	}
+}
+
+/* --- Размеры --- */
+.sm {
+	padding: 6px 10px;
+	font-size: 12px;
+	border-radius: 8px;
+}
+
+.md {
+	padding: 10px 18px;
+	font-size: 14px;
+	border-radius: 10px;
+}
+
+.lg {
+	padding: 12px 16px;
+	font-size: 15px;
+	font-weight: 500;
+	border-radius: 10px;
+}
+
+/* --- Варианты --- */
+.primary {
+	background: $accent;
+	color: $bg-card;
+
+	&:hover:not(:disabled) {
+		background: $accent-hover;
+	}
+}
+
+.secondary {
+	background: transparent;
+	border: 1px solid $border;
+	color: $text-muted;
+
+	&:hover:not(:disabled) {
+		border-color: $accent-light;
+		color: $accent;
+	}
+}
+
+.ghost {
+	background: transparent;
+	color: $text-muted;
+	padding: 7px 14px;
+
+	&:hover:not(:disabled) {
+		color: $accent;
+	}
+}
+
+.move {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	padding: 14px 8px;
+	background: $bg-input;
+	border: 1px solid $border-light;
+	border-radius: 14px;
+
+	&:hover:not(:disabled) {
+		background: $bg-input-hover;
+		border-color: $border-hover;
+		transform: translateY(-1px);
+	}
+}

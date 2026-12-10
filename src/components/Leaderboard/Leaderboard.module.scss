@@ -1,0 +1,105 @@
+.card {
+	align-self: start;
+}
+
+.header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin-bottom: 14px;
+}
+
+.titleWrapper {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	cursor: default;
+}
+
+.title {
+	font-size: 18px;
+	font-weight: 600;
+	color: $text-main;
+	margin: 0;
+}
+
+.arrow {
+	display: none;
+	font-size: 12px;
+	color: $text-muted;
+}
+
+.list {
+	list-style: none;
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.row {
+	display: grid;
+	grid-template-columns: 24px 1fr auto;
+	align-items: center;
+	gap: 10px;
+	padding: 8px 10px;
+	border-radius: 10px;
+	background: $bg-soft;
+	font-size: 14px;
+}
+
+.playerRow {
+	background: $accent-bg;
+	border: 1px solid $border-hover;
+}
+
+.rank {
+	font-size: 12px;
+	color: $text-light;
+	text-align: center;
+	font-weight: 600;
+}
+
+.name {
+	color: $text-main;
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.badge {
+	font-size: 10px;
+	font-weight: 600;
+	padding: 2px 6px;
+	border-radius: 6px;
+	background: $accent-light;
+	color: $bg-card;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+}
+
+.score {
+	font-weight: 600;
+	color: $accent;
+}
+
+@media (max-width: 900px) {
+	.list {
+		display: none;
+	}
+
+	.listOpen {
+		display: flex;
+		margin-top: 12px;
+	}
+
+	.titleWrapper {
+		cursor: pointer;
+	}
+
+	.arrow {
+		display: inline-block;
+	}
+}

@@ -1,0 +1,26 @@
+.app {
+	max-width: 1080px;
+	margin: 0 auto;
+	padding: 32px 20px 48px;
+}
+
+.heading {
+	font-size: 24px;
+	font-weight: 600;
+	color: $text-main;
+	margin-bottom: 20px;
+	text-align: center;
+}
+
+.grid {
+	display: grid;
+	grid-template-columns: 1fr 320px;
+	gap: 24px;
+	align-items: start;
+}
+
+@media (max-width: 900px) {
+	.grid {
+		grid-template-columns: 1fr;
+	}
+}

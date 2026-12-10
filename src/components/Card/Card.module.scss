@@ -1,0 +1,18 @@
+.card {
+	background: $bg-card;
+	border-radius: 16px;
+	box-shadow: $shadow-card;
+	transition: box-shadow 0.2s ease;
+}
+
+.p-none {
+	padding: 0;
+}
+
+.p-md {
+	padding: 16px;
+}
+
+.p-lg {
+	padding: 24px;
+}
